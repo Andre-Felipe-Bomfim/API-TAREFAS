@@ -15,7 +15,7 @@ public class Tarefa {
     private Long id;
     @Column(name = "nome")
     private String nome;
-    @Column(name = "data_Entrega")
+    @Column(name = "dataEntrega")
     private LocalDate dataEntrega;
     @Column(name = "responsavel")
     private String responsavel;
